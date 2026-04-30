@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": [
+    {
+      "code": "SQ",
+      "buy_freq": 4044,
+      "buy_volume": 26837300,
+      "buy_value": 185357180000,
+      "sell_freq": 586,
+      "sell_volume": 1499300,
+      "sell_value": 10374017500,
+      "buy_avg": 6906.70,
+      "sell_avg": 6919.24
+    },
+    {
+      "code": "AK",
+      "buy_freq": 4355,
+      "buy_volume": 16591800,
+      "buy_value": 114517012500,
+      "sell_freq": 5542,
+      "sell_volume": 19340600,
+      "sell_value": 133580562500,
+      "buy_avg": 6902.02,
+      "sell_avg": 6906.74
+    }
+  ],
+  "error": null
+}
