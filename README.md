@@ -1,10 +1,17 @@
 # IndexAlpha API
 
-Premium broker summary data for the Indonesian stock market.
+> Premium broker summary data API untuk saham Indonesia — ES, BBCA, TLKM, GGRM, dan semua saham IDX.
 
 ## What is this?
 
-A REST API delivering broker summary data for all IDX-listed stocks. Built for algo traders, quant researchers, and developers building Indonesian stock market tools.
+REST API yang deliver **ringkasan broker** untuk seluruh saham di Bursa Efek Indonesia (IDX). Dibuat untuk:
+- **Algo trader & robot trading** yang butuh data broker untuk sinyal
+- **Quant researcher** yang analisis aliran foreign vs local retail
+- **Developer fintech Indonesia** yang bangun tools saham
+
+## Indonesian Keywords
+
+data broker Indonesia, broker saham Indonesia, ringkasan broker IDX, data saham Indonesia API, ES fractional, BBCA broker flow, foreign retail flow, aliran foreign saham, IDX data untuk robot trading, Python saham Indonesia, data harian broker Indonesia, stock API Indonesia, fintech saham
 
 ## Quick Start
 
@@ -27,18 +34,23 @@ print(response.json())
 ## Installation
 
 ```bash
-# Get your API key at https://indexalpha.id/pricing
+# Get your API key di https://indexalpha.id/pricing
 export INDEXALPHA_API_KEY=your_key_here
 
-# Test with curl
+# Test dengan curl
 curl -X GET 'https://api.indexalpha.id/stocks/broker-summary?ticker=BBCA&from=2026-03-26&to=2026-03-26&investor=all' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer $INDEXALPHA_API_KEY'
 ```
 
-## Data
+## Data yang Didapat
 
-The API returns broker-level buy/sell frequency, volume, value, and average price for any ticker and date range.
+API mengembalikan detail per broker: buy/sell frequency, volume, value, dan harga rata-rata untuk setiap ticker dan range tanggal.
+
+Ini yang biasanya dicari developer:
+- **Foreign flow** — bisa pisahkan `investor=foreign` untuk lihat siapa yang beli
+- **Local retail** — `investor=local` untuk sinyal retail herd
+- **Semua aliran** — `investor=all` untuk analisis lengkap
 
 **Sample response:**
 ```json
@@ -62,15 +74,15 @@ The API returns broker-level buy/sell frequency, volume, value, and average pric
 
 ## Pricing
 
-| Plan | Price | Requests |
+| Plan | Harga | Requests |
 |------|-------|----------|
-| Free | Rp 0/mo | 5/day |
-| Starter | Rp 200,000/mo | 25,000/mo |
-| Professional | Rp 350,000/mo | 75,000/mo |
+| Free | Rp 0/bulan | 5/hari |
+| Starter | Rp 200.000/bulan | 25.000/bulan |
+| Professional | Rp 350.000/bulan | 75.000/bulan |
 | Enterprise | Custom | Unlimited |
 
-[Get your API key →](https://indexalpha.id/pricing)
+[Daftar & ambil API key →](https://indexalpha.id/pricing)
 
 ## Documentation
 
-Full docs at [indexalpha.id/docs](https://indexalpha.id/docs)
+Dokumentasi lengkap di [indexalpha.id/docs](https://indexalpha.id/docs)
